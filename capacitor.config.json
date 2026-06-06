@@ -1,0 +1,6 @@
+{
+  "appId": "com.autopass.app",
+  "appName": "AutoPass",
+  "webDir": "./public",
+  "bundledWebRuntime": false
+}
